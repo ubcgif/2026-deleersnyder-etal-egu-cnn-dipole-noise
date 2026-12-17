@@ -1,53 +1,48 @@
+# See docs at: https://mystmd.org/guide/frontmatter
 version: 1
 project:
-  # id: ubcgif-YEAR-AUTHORS-CONFERENCE
-  # title: TITLE
-  # description: DESCRIPTION
+  id: ubcgif-2026-deleersnyder-etal-egu
+  title: 'Discriminating dipole signals from geologically noisy electromagnetic induction data with convolutional neural networks'
+  description: 'Training a CNN to discriminate UXO dipole signals in EMI data and transferring it to field sites with unseen geological noise.'
   authors:
-    # - name: AUTHOR 1
-    #   email: EMAIL
-    #   corresponding: true
-    #   orcid: ORCID
-    #   affiliation:
-    #     id: ubc
-    #     name: Geophysical Inversion Facility, University of British Columbia, Vancouver, British Columbia
-    # - name: Lindsey J. Heagy
-    #   email: lheagy@eoas.ubc.ca
-    #   corresponding: true
-    #   orcid: 0000-0002-1551-5926
-    #   affiliation: ubc
-    # - name: Douglas W. Oldenburg
-    #   affiliation: ubc
-    #   email: doug@eos.ubc.ca
-    #   orcid: 0000-0002-4327-2124
-  # banner: banner.png
+    - name: Wouter Deleersnyder
+      email: wdls@eoas.ubc.ca
+      orcid: 0000-0003-4481-1801
+      corresponding: true
+      affiliation: ubc
+    - name: Jorge Lopez-Alvis
+      email: lopez.alvis@geociencias.unam.mx
+      orcid: 0000-0001-8626-117X
+      corresponding: false
+      affiliations:
+        - unam
+        - ubc
+    - name: Laurens Beran
+      email: laurens.beran@btgeophysics.com
+      corresponding: false
+      affiliation: btg
+    - name: Lindsey J. Heagy
+      email: lheagy@eoas.ubc.ca
+      orcid: 0000-0002-1551-5926
+      corresponding: false
+      affiliation: ubc
+  affiliations:
+    - id: ubc
+      name: Geophysical Inversion Facility, University of British Columbia, Vancouver, British Columbia, Canada
+    - id: unam
+      name: Instituto de Geociencias, Universidad Nacional Autónoma de México, México
+    - id: btg
+      name: Black Tusk Geophysics
   thumbnail: thumbnail.png
-  # subject: Electromagnetics
   venue:
-    # title: CONFERENCE NAME
-    # url: CONFERENCE URL
-  # license: CC-BY-4.0
-  # open_access: true
-  # doi: DOI
-  # date: YYYY-MM-DD
-  abbreviations:
-    # DC: direct current
-    # EM: electromagnetics
-  # github:
-  # bibliography: []
-  # keywords:
-  #   - Controlled source electromagnetics (CSEM)
-  #   - Downhole methods
-  #   - Numerical modelling
-  #   - Electrical properties
-  #   - Magnetic properties
+    title: 'EGU General Assembly 2026, session SM6.5'
+    url: https://meetingorganizer.copernicus.org/EGU26/session/55761
+  date: 2026-05-08
+  license: CC-BY-4.0
+  open_access: true
+  doi: 10.5194/egusphere-egu26-3956
+  # github: https://github.com/ubcgif/2026-deleersnyder-etal-egu-cnn-dipole-noise
+  bibliography:
+    - references.bib
 site:
   template: article-theme
-  actions:
-    # - title: pdf
-    #   url: ARTICLE-NAME.pdf
-    #   static: true
-    # - title: slides
-    #   url: presentation/SLIDES-NAME.pdf
-    #   static: true
-  # domains: []
